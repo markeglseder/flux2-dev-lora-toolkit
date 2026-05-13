@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+build/
+dist/
+
+# Virtual envs
+venv/
+venv314/
+.venv/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Test + coverage
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Project memory / agent configs
+.aim/
+.claude/
+CLAUDE.md
+
+# Training artifacts
+data/
+output/
+outputs/
+exports/
+comparison_output/
+demo_output/
+test_output/
+
+# Logs
+*.log
+runs/
+wandb/
