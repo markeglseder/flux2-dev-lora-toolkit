@@ -56,14 +56,16 @@ everything you can do in the UI you can also script.
 
 ## Screenshots
 
-<!-- TODO: add screenshots -->
-
 | | |
 |---|---|
-| ![Training tab](docs/screenshots/training.png) | ![Evaluation tab](docs/screenshots/evaluation.png) |
-| Training tab with the live VRAM estimator | Side-by-side checkpoint comparison |
-| ![Dataset tools](docs/screenshots/dataset.png) | ![Hyperparameter search](docs/screenshots/optimization.png) |
-| Dataset validation and analysis | Optuna run with intermediate scores |
+| ![Training tab — top](docs/screenshots/training_0.jpg) | ![Training tab — bottom](docs/screenshots/training_1.jpg) |
+| Training tab: model, dataset, and LoRA configuration | Training tab: validation, checkpoints, and live VRAM estimate |
+| ![Evaluation](docs/screenshots/evaluation.jpg) | ![Dataset tools](docs/screenshots/dataset.jpg) |
+| Checkpoint comparison and CLIP-based quality scoring | Dataset validation and analysis |
+| ![Augmentation](docs/screenshots/augmentation.jpg) | ![Batch processing](docs/screenshots/batch_processes.jpg) |
+| Caption and image augmentation pipeline | Batch processing across multiple datasets |
+| ![Hyperparameter search](docs/screenshots/optimization.jpg) | |
+| Optuna run with intermediate scores per trial | |
 
 ---
 
@@ -86,8 +88,8 @@ memory.
 ## Setup
 
 ```bash
-git clone <this repo>
-cd flux2-dev-training-toolkit
+git clone https://github.com/markeglseder/flux2-dev-lora-toolkit.git
+cd flux2-dev-lora-toolkit
 
 python3.14 -m venv venv314
 source venv314/bin/activate

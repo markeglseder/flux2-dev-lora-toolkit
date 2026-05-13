@@ -329,7 +329,7 @@ class LoRATrainingApp:
             gr.Markdown(
                 """
                 ---
-                **Flux2-dev LoRA Training Toolkit** | Built with Gradio | [Documentation](https://github.com/your-repo/docs) | [GitHub](https://github.com/your-repo)
+                **Flux2-dev LoRA Training Toolkit** | [GitHub](https://github.com/markeglseder/flux2-dev-lora-toolkit)
                 """,
                 elem_classes=["app-footer"],
             )

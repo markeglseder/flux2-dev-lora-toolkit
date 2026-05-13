@@ -1,6 +1,8 @@
-Drop PNG screenshots here with these names so the top-level README picks them up:
+Screenshots referenced by the top-level README:
 
-- `training.png` — Training tab (live VRAM estimator panel visible)
-- `evaluation.png` — Evaluation tab with a checkpoint comparison
-- `dataset.png` — Dataset tools (analysis or validation view)
-- `optimization.png` — Optuna run page
+- `training_0.jpg` / `training_1.jpg` — Training tab, top and bottom halves
+- `evaluation.jpg` — Evaluation tab with a checkpoint comparison
+- `dataset.jpg` — Dataset tools (validation / analysis view)
+- `augmentation.jpg` — Caption + image augmentation pipeline
+- `batch_processes.jpg` — Batch processing tab
+- `optimization.jpg` — Optuna hyperparameter search run

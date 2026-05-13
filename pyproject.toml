@@ -82,7 +82,8 @@ dev = [
 ]
 
 [project.urls]
-Repository = "https://github.com/bytes/flux2-dev-training-toolkit"
+Repository = "https://github.com/markeglseder/flux2-dev-lora-toolkit"
+Issues = "https://github.com/markeglseder/flux2-dev-lora-toolkit/issues"
 
 [project.scripts]
 flux2-lora = "flux2_lora.cli:app"
