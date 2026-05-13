@@ -21,14 +21,15 @@ everything you can do in the UI you can also script.
 **Training**
 
 - Three presets (`character`, `style`, `concept`) tuned for the most common
-  LoRA shapes, plus a base config you can override.
-- Live VRAM estimator in the UI that reads your current settings and tells
-  you whether the run will fit before you start it.
+  LoRA shapes, plus a base config you can override and three one-click
+  quick-presets in the UI (Fast / Quality / Low VRAM).
+- Live VRAM estimator that reads your current settings and tells you
+  whether the run will fit before you start it.
 - LoRA injection through PEFT into the FLUX2 attention modules
   (`to_k / to_q / to_v / to_out.0`), with optional DoRA.
 - Resume-from-checkpoint, gradient checkpointing, VAE / attention slicing,
   CPU-first loading, and bfloat16 / float16 / float32 — all toggleable.
-- Optuna-driven hyperparameter search over rank, alpha, LR, batch size and
+- Optuna-driven hyperparameter search over rank, alpha, LR, batch size, and
   gradient accumulation if you want to chase a few extra percent.
 
 **Evaluation**
@@ -38,13 +39,29 @@ everything you can do in the UI you can also script.
   compares samples back to the training set.
 - A `select-best` command that ranks checkpoints by a composite score so you
   don't ship the last-step weights by reflex.
+- Single-prompt sampling for quick spot-checks of a trained adapter.
 
 **Dataset tools**
 
 - Validator that catches missing captions, weird resolutions, and bad file
   extensions before training rather than after.
-- Augmentation pipeline (flip, crop, light colour jitter) for small datasets.
+- Image browser with thumbnails, captions, and dataset statistics so you can
+  flip through what's about to be trained on.
 - Caption loading from `.txt`, `.caption`, EXIF, or sidecar JSON.
+
+**Augmentation**
+
+- Standalone tab that expands a small dataset with horizontal flips, mild
+  brightness/contrast jitter, and synonym replacement on captions.
+- Before/after preview so you can sanity-check the output before generating
+  the full augmented set.
+
+**Batch operations**
+
+- Queue multiple training jobs to run sequentially across different
+  datasets or configurations.
+- Save and reuse configurations as templates, track experiments across
+  runs, and export results for downstream analysis.
 
 **Monitoring**
 
@@ -59,13 +76,16 @@ everything you can do in the UI you can also script.
 | | |
 |---|---|
 | ![Training tab — top](docs/screenshots/training_0.jpg) | ![Training tab — bottom](docs/screenshots/training_1.jpg) |
-| Training tab: model, dataset, and LoRA configuration | Training tab: validation, checkpoints, and live VRAM estimate |
-| ![Evaluation](docs/screenshots/evaluation.jpg) | ![Dataset tools](docs/screenshots/dataset.jpg) |
-| Checkpoint comparison and CLIP-based quality scoring | Dataset validation and analysis |
-| ![Augmentation](docs/screenshots/augmentation.jpg) | ![Batch processing](docs/screenshots/batch_processes.jpg) |
-| Caption and image augmentation pipeline | Batch processing across multiple datasets |
-| ![Hyperparameter search](docs/screenshots/optimization.jpg) | |
-| Optuna run with intermediate scores per trial | |
+| Training tab — model setup with the live VRAM estimate panel | Training tab — LoRA hyperparameters and training schedule |
+| ![Dataset tools](docs/screenshots/dataset.jpg) | ![Augmentation](docs/screenshots/augmentation.jpg) |
+| Dataset tools — validation stats, image browser, and thumbnails | Augmentation tab — image + caption augmentation with before/after preview |
+| ![Evaluation](docs/screenshots/evaluation.jpg) | ![Hyperparameter search](docs/screenshots/optimization.jpg) |
+| Evaluation tab — sample generation, quality scoring, and checkpoint comparison | Optuna hyperparameter search — setup, live progress, and trial history |
+
+<p align="center">
+  <img src="docs/screenshots/batch_processes.jpg" alt="Batch operations" width="80%"><br>
+  <em>Batch operations — queue multiple training jobs, save templates, and bulk-evaluate</em>
+</p>
 
 ---
 
